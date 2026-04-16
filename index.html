@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wonder | Buzos y Ropa Urbana - Fabricantes Directos</title>
+    <meta name="description" content="Wonder - Fabricantes de buzos y ropa urbana. Compra directa de fábrica con envíos a todo el país. Experiencia 3D y diseño premium.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <!-- Spline 3D Viewer -->
+    <script type="module" src="https://unpkg.com/@splinetool/viewer@1.0.94/build/spline-viewer.js"></script>
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">WONDER.</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Colecciones</a></li>
+                <li><a href="#about">Nosotros</a></li>
+            </ul>
+            <button class="nav-cta">Comprar Ahora</button>
+            
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="badge fade-in-up">Nueva Colección 2026</div>
+                <h1 class="hero-title fade-in-up delay-1">REDEFINE<br>TU ESTILO<br><span class="highlight">URBANO</span></h1>
+                <p class="hero-subtitle fade-in-up delay-2">Buzos y ropa streetwear de alta calidad. Directo de fábrica a tu guardarropa. Siente el poder del diseño premium.</p>
+                <div class="hero-buttons fade-in-up delay-3">
+                    <button class="btn-primary">Explorar Colección</button>
+                    <button class="btn-secondary">Ver Catálogo</button>
+                </div>
+            </div>
+            <div class="hero-3d fade-in-scale">
+                <spline-viewer loading-anim-type="spinner-small-light" url="https://prod.spline.design/dMelv96UcVTaLD1G/scene.splinecode"></spline-viewer>
+                <div class="drag-hint">
+                    <span>Arrastra para rotar 3D</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="feature-card tilt-card">
+                <div class="icon-wrapper">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <h3>Fabricantes Directos</h3>
+                <p>Calidad indiscutible y el mejor precio del mercado sin intermediarios.</p>
+                <div class="card-glow"></div>
+            </div>
+            <div class="feature-card tilt-card">
+                <div class="icon-wrapper">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+                </div>
+                <h3>Envíos Nacionales</h3>
+                <p>A todo el país. Recibe tu pedido directamente en la puerta de tu casa.</p>
+                <div class="card-glow"></div>
+            </div>
+            <div class="feature-card tilt-card">
+                <div class="icon-wrapper">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </div>
+                <h3>Diseño Premium</h3>
+                <p>Telas super seleccionadas y cortes oversize que marcan tendencia.</p>
+                <div class="card-glow"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
